@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal homepage of Xiaoyu Liu — AI, computer vision, intelligent manufacturing, and practical software development." />
+  <title>Xiaoyu Liu | Personal Homepage</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a class="brand" href="#top">Xiaoyu Liu</a>
+      <button class="menu-button" id="menuButton" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <nav class="site-nav" id="siteNav">
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#research">Research</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-inner">
+        <img class="profile-photo" src="assets/profile.jpg" alt="Portrait of Xiaoyu Liu" />
+        <div class="hero-copy">
+          <p class="eyebrow">AI · Computer Vision · Intelligent Manufacturing · Builder</p>
+          <h1>Xiaoyu Liu <span>刘笑予</span></h1>
+          <p class="hero-title">M.Eng. in Intelligent Manufacturing, Peking University · 2026–2029 (expected)</p>
+          <p class="hero-subtitle">B.S. in Electronic and Computer Engineering, Shanghai Jiao Tong University</p>
+          <div class="hero-links">
+            <a class="button primary" href="mailto:18186198406@126.com">18186198406@126.com</a>
+            <a class="button" id="githubProfileLink" href="#" target="_blank" rel="noreferrer">GitHub</a>
+            <!-- Optional: replace # with your real LinkedIn / Google Scholar / CV URL. -->
+            <!-- <a class="button" href="#" target="_blank" rel="noreferrer">LinkedIn</a> -->
+            <!-- <a class="button" href="assets/Xiaoyu_Liu_CV.pdf" target="_blank">CV</a> -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="section-heading">
+        <p class="section-kicker">01</p>
+        <h2>About</h2>
+      </div>
+      <div class="about-grid">
+        <div class="prose card soft-card">
+          <p>
+            I am interested in building practical intelligent systems at the intersection of
+            <strong>AI, computer vision, intelligent manufacturing, and software engineering</strong>.
+            My work spans AI-assisted content generation, laboratory information systems,
+            lightweight visual recognition, industrial defect inspection, and data-driven optimization.
+          </p>
+          <p>
+            I enjoy turning research ideas into usable tools and prototypes. Alongside academic work,
+            I am especially interested in developing <strong>games, apps, AI tools, and interactive products</strong>
+            that connect algorithms with real user experiences.
+          </p>
+        </div>
+        <div class="interest-card card">
+          <h3>Current Interests</h3>
+          <div class="chips">
+            <span>Computer Vision</span>
+            <span>Generative AI</span>
+            <span>Intelligent Manufacturing</span>
+            <span>Human-centered AI</span>
+            <span>Game & App Development</span>
+            <span>Data Visualization</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="education">
+      <div class="section-heading">
+        <p class="section-kicker">02</p>
+        <div>
+          <h2>Education</h2>
+          <p class="section-note">From Wuhan to Shanghai and Beijing — a continuous path in science, engineering, and technology.</p>
+        </div>
+      </div>
+
+      <div class="education-grid primary-education-grid">
+        <article class="edu-card card edu-card-major">
+          <div class="edu-school-mark mark-pku" aria-hidden="true">PKU</div>
+          <div class="edu-content">
+            <div class="edu-topline">
+              <div>
+                <h3>Peking University</h3>
+                <p class="edu-cn">北京大学</p>
+                <p>M.Eng. in Intelligent Manufacturing · College of Engineering</p>
+              </div>
+              <span>2026.09 – 2029.06 (expected)</span>
+            </div>
+            <p class="muted">Graduate study focused on intelligent manufacturing and AI-enabled engineering systems.</p>
+          </div>
+        </article>
+
+        <article class="edu-card card edu-card-major">
+          <div class="edu-school-mark mark-sjtu" aria-hidden="true">SJTU</div>
+          <div class="edu-content">
+            <div class="edu-topline">
+              <div>
+                <h3>Shanghai Jiao Tong University</h3>
+                <p class="edu-cn">上海交通大学</p>
+                <p>B.S. in Electronic and Computer Engineering · UM-SJTU Joint Institute</p>
+              </div>
+              <span>2022.09 – 2026</span>
+            </div>
+            <p class="muted">Selected coursework: AI, Robotics, Computational Methods for Statistics and Data Science.</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="education-subheading">
+        <span>Earlier Education</span>
+        <div></div>
+      </div>
+
+      <div class="earlier-education-grid">
+        <article class="edu-card card edu-card-compact">
+          <div class="edu-school-mark mark-ccnu1" aria-hidden="true">CCNU</div>
+          <div class="edu-content">
+            <h3>No. 1 High School Affiliated to Central China Normal University</h3>
+            <p class="edu-cn">华中师范大学第一附属中学</p>
+            <p class="muted">High School</p>
+          </div>
+        </article>
+
+        <article class="edu-card card edu-card-compact">
+          <div class="edu-school-mark mark-wuluo" aria-hidden="true">WLE</div>
+          <div class="edu-content">
+            <h3>Wuluolu Experimental Junior High School</h3>
+            <p class="edu-cn">武珞路实验初级中学</p>
+            <p class="muted">Junior High School</p>
+          </div>
+        </article>
+
+        <article class="edu-card card edu-card-compact">
+          <div class="edu-school-mark mark-ccnups" aria-hidden="true">CCNU</div>
+          <div class="edu-content">
+            <h3>Primary School Attached to Central China Normal University</h3>
+            <p class="edu-cn">华中师范大学附属小学</p>
+            <p class="muted">Primary School</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="experience">
+      <div class="section-heading">
+        <p class="section-kicker">03</p>
+        <h2>Research & Project Experience</h2>
+      </div>
+      <div class="timeline">
+        <article class="timeline-item">
+          <div class="timeline-date">2025.09 – 2025.12</div>
+          <div class="timeline-content card">
+            <h3>Battery Top-cover Defect Inspection <span>· Bachelor Thesis</span></h3>
+            <p>Designed an end-to-end framework for industrial defect inspection under high reflection, small-data, and real-time constraints.</p>
+            <ul>
+              <li>Built a multi-exposure image fusion pipeline with Hough-circle localization and ROI-targeted fusion.</li>
+              <li>Developed the AIMS defect synthesis platform using Poisson image editing to expand defect data.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="timeline-item">
+          <div class="timeline-date">2025.03 – 2025.05</div>
+          <div class="timeline-content card">
+            <h3>AI-Assisted 2D Game Asset Generation <span>· ByteDance, Zero36 Studio</span></h3>
+            <p>Explored production-ready workflows that combine game art creation with generative AI.</p>
+            <ul>
+              <li>Designed a Stable Diffusion + ControlNet pipeline for end-to-end line-art coloring.</li>
+              <li>Supported style transfer and improved the efficiency of repetitive art-production tasks.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="timeline-item">
+          <div class="timeline-date">2025.02 – 2025.03</div>
+          <div class="timeline-content card">
+            <h3>CNAS Laboratory Management System <span>· Fresenius R&D Project</span></h3>
+            <p>Developed a Django-based laboratory information system backed by a structured database.</p>
+            <ul>
+              <li>Implemented test, template, instrument, and personnel management modules.</li>
+              <li>Added email alerts, automatic calculations and visualization, key-field checks, backup, and export.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="timeline-item">
+          <div class="timeline-date">2024.10 – 2025.05</div>
+          <div class="timeline-content card">
+            <h3>Lightweight Facial Expression Recognition <span>· Future Scholar Program</span></h3>
+            <p>Contributed to LLMamba-Net, a lightweight facial-expression recognition model.</p>
+            <ul>
+              <li>Designed and implemented the MCCLA module combining spatial and channel attention.</li>
+              <li>Contributed to the LCB-Mamba module for efficient local/global context modeling.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="section-heading">
+        <p class="section-kicker">04</p>
+        <div>
+          <h2>GitHub Projects</h2>
+          <p class="section-note">Selected public repositories from my GitHub.</p>
+        </div>
+      </div>
+
+      <div class="github-project-grid" id="githubProjects">
+        <article class="github-status card">
+          <p>Loading GitHub projects…</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="research">
+      <div class="section-heading">
+        <p class="section-kicker">05</p>
+        <div>
+          <h2>Selected Research</h2>
+          <p class="section-note">Only one representative publication is shown, keeping the emphasis on your overall profile and projects.</p>
+        </div>
+      </div>
+      <article class="research-card card">
+        <div class="research-badge">PRCV 2025</div>
+        <div>
+          <h3>LLMamba-Net: A Lightweight Network Integrating Linear Mamba for Facial Expression Recognition</h3>
+          <p class="authors">Kaidi Hu, <strong>Xiaoyu Liu</strong>, Guojiao Zhao, Ruigang Yang</p>
+          <p>Contributed to lightweight feature modeling through the MCCLA and LCB-Mamba components.</p>
+          <a class="text-link" href="https://doi.org/10.1007/978-981-95-5676-2_29" target="_blank" rel="noreferrer">Paper / DOI ↗</a>
+        </div>
+      </article>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div>
+      <strong>Xiaoyu Liu</strong>
+      <p>Building useful things with AI, vision, and engineering.</p>
+    </div>
+    <div class="footer-right">
+      <a href="mailto:18186198406@126.com">18186198406@126.com</a>
+      <p>Last updated: Aug 2026.</p>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+  <script>
+    // ============================================================
+    // EDIT THIS ONCE: replace with your real GitHub username.
+    // Example: const GITHUB_USERNAME = 'octocat';
+    // ============================================================
+    const GITHUB_USERNAME = 'YOUR_GITHUB_USERNAME';
+    const MAX_GITHUB_PROJECTS = 6;
+
+    const menuButton = document.getElementById('menuButton');
+    const siteNav = document.getElementById('siteNav');
+    const backToTop = document.getElementById('backToTop');
+    const githubProfileLink = document.getElementById('githubProfileLink');
+    const githubProjects = document.getElementById('githubProjects');
+
+    menuButton.addEventListener('click', () => {
+      const open = siteNav.classList.toggle('open');
+      menuButton.setAttribute('aria-expanded', String(open));
+    });
+
+    siteNav.querySelectorAll('a').forEach((link) => {
+      link.addEventListener('click', () => {
+        siteNav.classList.remove('open');
+        menuButton.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    window.addEventListener('scroll', () => {
+      backToTop.classList.toggle('show', window.scrollY > 500);
+    });
+
+    backToTop.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    function escapeHtml(value = '') {
+      return String(value)
+        .replaceAll('&', '&amp;')
+        .replaceAll('<', '&lt;')
+        .replaceAll('>', '&gt;')
+        .replaceAll('"', '&quot;')
+        .replaceAll("'", '&#039;');
+    }
+
+    function formatUpdated(dateString) {
+      const date = new Date(dateString);
+      return new Intl.DateTimeFormat('en', {
+        year: 'numeric',
+        month: 'short'
+      }).format(date);
+    }
+
+    async function loadGithubProjects() {
+      if (!GITHUB_USERNAME || GITHUB_USERNAME === 'YOUR_GITHUB_USERNAME') {
+        githubProfileLink.href = 'https://github.com/';
+        githubProjects.innerHTML = `
+          <article class="github-status card">
+            <p><strong>Add your GitHub username to show your repositories here.</strong></p>
+            <p>Open <code>index.html</code>, find <code>GITHUB_USERNAME</code>, and replace <code>YOUR_GITHUB_USERNAME</code> with your username.</p>
+          </article>`;
+        return;
+      }
+
+      githubProfileLink.href = `https://github.com/${GITHUB_USERNAME}`;
+
+      try {
+        const response = await fetch(`https://api.github.com/users/${GITHUB_USERNAME}/repos?per_page=100&sort=updated`);
+        if (!response.ok) throw new Error(`GitHub API returned ${response.status}`);
+
+        const repos = await response.json();
+        const selected = repos
+          .filter((repo) => !repo.fork && !repo.archived)
+          .sort((a, b) => {
+            const scoreA = a.stargazers_count * 5 + a.forks_count * 2;
+            const scoreB = b.stargazers_count * 5 + b.forks_count * 2;
+            return scoreB - scoreA || new Date(b.updated_at) - new Date(a.updated_at);
+          })
+          .slice(0, MAX_GITHUB_PROJECTS);
+
+        if (!selected.length) {
+          githubProjects.innerHTML = `
+            <article class="github-status card">
+              <p>No public repositories are available yet.</p>
+            </article>`;
+          return;
+        }
+
+        githubProjects.innerHTML = selected.map((repo) => `
+          <article class="github-repo-card card">
+            <div class="repo-card-top">
+              <div class="repo-icon" aria-hidden="true">&lt;/&gt;</div>
+              <span class="repo-visibility">Public</span>
+            </div>
+            <h3>${escapeHtml(repo.name)}</h3>
+            <p class="repo-description">${escapeHtml(repo.description || 'A personal GitHub project.')}</p>
+            <div class="repo-details">
+              ${repo.language ? `<span>${escapeHtml(repo.language)}</span>` : ''}
+              <span>★ ${repo.stargazers_count}</span>
+              <span>Updated ${formatUpdated(repo.updated_at)}</span>
+            </div>
+            <a class="repo-link" href="${repo.html_url}" target="_blank" rel="noreferrer">View on GitHub ↗</a>
+          </article>
+        `).join('');
+      } catch (error) {
+        console.error(error);
+        githubProjects.innerHTML = `
+          <article class="github-status card">
+            <p><strong>GitHub projects could not be loaded right now.</strong></p>
+            <p>You can still visit my <a class="text-link" href="https://github.com/${GITHUB_USERNAME}" target="_blank" rel="noreferrer">GitHub profile ↗</a>.</p>
+          </article>`;
+      }
+    }
+
+    loadGithubProjects();
+  </script>
+</body>
+</html>
